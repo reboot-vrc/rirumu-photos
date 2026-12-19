@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "savedAt": "2026-12-19T13:19:26.501Z",
+  "savedAt": "2026-12-19T13:39:35.855Z",
   "selectedFolderId": "main",
   "folders": [
     {
@@ -12,6 +12,12 @@
           "url": "https://youtu.be/GmIl570v1Yc",
           "iosUrl": "",
           "durationSec": 0
+        },
+        {
+          "title": "CityPop Chill J-POP BGM",
+          "url": "https://youtu.be/DJ5ONzsRH_o",
+          "iosUrl": "https://reboot-vrc.github.io/rirumu-photos/ios-jpop-playlist-citypop-chill-j-pop-bgm-mxugfvwxoqe5.mp4",
+          "durationSec": 2240
         }
       ]
     },
