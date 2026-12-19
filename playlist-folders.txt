@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "savedAt": "2026-12-19T12:42:25.911Z",
+  "savedAt": "2026-12-19T13:11:34.968Z",
   "selectedFolderId": "main",
   "folders": [
     {
@@ -8,10 +8,10 @@
       "name": "メイン",
       "entries": [
         {
-          "title": "初期動画テスト用",
-          "url": "https://youtu.be/GmIl570v1Yc",
-          "iosUrl": "",
-          "durationSec": 0
+          "title": "Big Buck Bunny（mp4直リンク）",
+          "url": "https://archive.org/download/BigBuckBunny_124/Content/big_buck_bunny_720p_surround.mp4",
+          "iosUrl": "https://archive.org/download/BigBuckBunny_124/Content/big_buck_bunny_720p_surround.mp4",
+          "durationSec": 596
         }
       ]
     },
@@ -20,10 +20,10 @@
       "name": "CM入り",
       "entries": [
         {
-          "title": "初期動画テスト用",
-          "url": "https://youtu.be/GmIl570v1Yc",
-          "iosUrl": "",
-          "durationSec": 0
+          "title": "Big Buck Bunny（mp4直リンク）",
+          "url": "https://archive.org/download/BigBuckBunny_124/Content/big_buck_bunny_720p_surround.mp4",
+          "iosUrl": "https://archive.org/download/BigBuckBunny_124/Content/big_buck_bunny_720p_surround.mp4",
+          "durationSec": 596
         },
         {
           "title": "RebootSurvivors 30秒CM",
