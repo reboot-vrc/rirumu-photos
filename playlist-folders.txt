@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "savedAt": "2026-12-19T02:43:53.439Z",
+  "selectedFolderId": "main",
+  "folders": [
+    {
+      "id": "main",
+      "name": "メイン",
+      "entries": [
+        {
+          "title": "初期動画",
+          "url": "https://youtu.be/GmIl570v1Yc",
+          "iosUrl": "",
+          "durationSec": 0
+        }
+      ]
+    }
+  ]
+}
