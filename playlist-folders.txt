@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "savedAt": "2026-12-19T13:39:35.855Z",
+  "savedAt": "2026-12-19T13:42:12.679Z",
   "selectedFolderId": "main",
   "folders": [
     {
@@ -18,6 +18,12 @@
           "url": "https://youtu.be/DJ5ONzsRH_o",
           "iosUrl": "https://reboot-vrc.github.io/rirumu-photos/ios-jpop-playlist-citypop-chill-j-pop-bgm-mxugfvwxoqe5.mp4",
           "durationSec": 2240
+        },
+        {
+          "title": "[TAMAONSEN]It's All Because of You feat. らっぷびと",
+          "url": "https://youtu.be/vWCh9ijD8hM?si=OVMYjEseTNPzE_FT",
+          "iosUrl": "https://reboot-vrc.github.io/rirumu-photos/ios-hip-hop-rap-tamaonsen-it-s-all-because-o-ktk8kd7yv7.mp4",
+          "durationSec": 0
         }
       ]
     },
