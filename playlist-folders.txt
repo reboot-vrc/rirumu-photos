@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "savedAt": "2026-12-19T02:44:29.355Z",
+  "savedAt": "2026-12-19T12:42:25.911Z",
   "selectedFolderId": "main",
   "folders": [
     {
@@ -12,6 +12,24 @@
           "url": "https://youtu.be/GmIl570v1Yc",
           "iosUrl": "",
           "durationSec": 0
+        }
+      ]
+    },
+    {
+      "id": "cm",
+      "name": "CM入り",
+      "entries": [
+        {
+          "title": "初期動画テスト用",
+          "url": "https://youtu.be/GmIl570v1Yc",
+          "iosUrl": "",
+          "durationSec": 0
+        },
+        {
+          "title": "RebootSurvivors 30秒CM",
+          "url": "https://reboot-vrc.github.io/rirumu-photos/rebootsurvivors-cm-30s.mp4",
+          "iosUrl": "https://reboot-vrc.github.io/rirumu-photos/rebootsurvivors-cm-30s.mp4",
+          "durationSec": 30
         }
       ]
     }
