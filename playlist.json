@@ -9,5 +9,22 @@
         "playerIndex": 0
       }
     ]
+  },
+  {
+    "title": "CM入り",
+    "entries": [
+      {
+        "title": "初期動画テスト用",
+        "url": "https://youtu.be/GmIl570v1Yc",
+        "urlForQuest": "",
+        "playerIndex": 0
+      },
+      {
+        "title": "RebootSurvivors 30秒CM",
+        "url": "https://reboot-vrc.github.io/rirumu-photos/rebootsurvivors-cm-30s.mp4",
+        "urlForQuest": "https://reboot-vrc.github.io/rirumu-photos/rebootsurvivors-cm-30s.mp4",
+        "playerIndex": 0
+      }
+    ]
   }
 ]
